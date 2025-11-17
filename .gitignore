@@ -1,0 +1,10 @@
+.idea/
+*.iml
+out/
+*.iws
+
+.DS_Store
+Thumbs.db
+
+node_modules/
+dist/
